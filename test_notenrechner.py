@@ -1,6 +1,6 @@
 import unittest
 from notenrechner import Notenrechner
-# hallo 
+
 
 class TestNotenrechner(unittest.TestCase):
 
